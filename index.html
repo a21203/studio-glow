@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Studio Glow</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body id="top">
+
+  <header class="site-header">
+    <div class="header-bar">
+      <nav class="nav-left" aria-label="Navegación principal">
+        <a class="nav-link" href="#top">Inicio</a>
+        <span class="nav-sep">|</span>
+        <a class="nav-link" href="#servicios">Servicios</a>
+        <span class="nav-sep">|</span>
+        <a class="nav-link" href="#equipo">Equipo</a>
+        <span class="nav-sep">|</span>
+        <a class="nav-link" href="#contacto">Contáctanos</a>
+      </nav>
+
+      <div class="brand-center">
+        <span class="brand-text">STUDIO GLOW</span>
+      </div>
+
+      <div class="nav-right">
+        <a class="nav-link" href="#galeria">Galería</a>
+        <a class="btn-top" href="reserva.html">Reservar cita</a>
+      </div>
+
+      <button class="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="header-line"></div>
+
+    <nav class="mobile-menu" aria-label="Menú móvil">
+      <a class="mobile-link" href="#top">Inicio</a>
+      <a class="mobile-link" href="#servicios">Servicios</a>
+      <a class="mobile-link" href="#equipo">Equipo</a>
+      <a class="mobile-link" href="#galeria">Galería</a>
+      <a class="mobile-link" href="#contacto">Contáctanos</a>
+      <a class="mobile-link mobile-link--btn" href="reserva.html">Reservar cita</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Portada">
+      <div class="hero-content">
+        <div class="hero-scissors" aria-hidden="true">✂</div>
+
+        <h1 class="hero-logo">STUDIO GLOW</h1>
+
+        <h2 class="hero-title">
+          Tu estilo,<br>
+          nuestro arte.
+        </h2>
+
+        <p class="hero-sub">
+          Cortes, color y tratamientos personalizados.
+        </p>
+
+        <a class="hero-bottom-link" href="reserva.html">RESERVAR CITA</a>
+      </div>
+
+      <div class="hero-star" aria-hidden="true">✦</div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <h2 class="section-title">Servicios</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3 class="card-title">Corte</h3>
+            <p class="card-text">Corte + acabado.</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Color</h3>
+            <p class="card-text">Tinte + matiz.</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Tratamiento</h3>
+            <p class="card-text">Hidratación profunda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="equipo">
+      <div class="container">
+        <h2 class="section-title">Equipo</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3 class="card-title">Alex</h3>
+            <p class="card-text">Corte & styling</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Sam</h3>
+            <p class="card-text">Colorista</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Dani</h3>
+            <p class="card-text">Tratamientos</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeria">
+      <div class="container">
+        <h2 class="section-title">Galería</h2>
+
+        <div class="gallery-track-wrapper">
+          <div class="gallery-track">
+            <div class="gallery-item"><img class="gallery-img" src="img/img1.avif" alt="Galería 1"></div>
+            <div class="gallery-item"><img class="gallery-img" src="img/img2.avif" alt="Galería 2"></div>
+            <div class="gallery-item"><img class="gallery-img" src="img/img3.jpg" alt="Galería 3"></div>
+            <div class="gallery-item"><img class="gallery-img" src="img/peluqueria.png" alt="Galería 4"></div>
+            
+            <div class="gallery-item"><img class="gallery-img" src="img/img1.avif" alt="Galería 1"></div>
+            <div class="gallery-item"><img class="gallery-img" src="img/img2.avif" alt="Galería 2"></div>
+            <div class="gallery-item"><img class="gallery-img" src="img/img3.jpg" alt="Galería 3"></div>
+            <div class="gallery-item"><img class="gallery-img" src="img/peluqueria.png" alt="Galería 4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contacto">
+      <div class="container">
+        <h2 class="section-title">Contáctanos</h2>
+
+        <form class="contact" action="#">
+          <label class="field">
+            <span class="field-label">Email</span>
+            <input class="field-input" type="email" placeholder="tu@email.com" required>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Mensaje</span>
+            <textarea class="field-input field-area" rows="4" placeholder="¿Qué necesitas?"></textarea>
+          </label>
+
+          <button class="btn-main" type="submit">Enviar</button>
+
+          <p class="fineprint fineprint-hidden">Oculto para demostrar visibility.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <span>© Studio Glow</span>
+        <a class="footer-link" href="#top">Volver arriba</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    hamburger.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('mobile-menu--open');
+      hamburger.classList.toggle('hamburger--open', open);
+      hamburger.setAttribute('aria-expanded', open);
+    });
+    // Cerrar al pulsar un enlace
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('mobile-menu--open');
+        hamburger.classList.remove('hamburger--open');
+        hamburger.setAttribute('aria-expanded', false);
+      });
+    });
+  </script>
+</body>
+</html>
+

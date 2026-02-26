@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reservar cita | Studio Glow</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <nav class="nav-left" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html#top">Inicio</a>
+        <span class="nav-sep">|</span>
+        <a class="nav-link" href="index.html#servicios">Servicios</a>
+        <span class="nav-sep">|</span>
+        <a class="nav-link" href="index.html#equipo">Equipo</a>
+        <span class="nav-sep">|</span>
+        <a class="nav-link" href="index.html#contacto">Contáctanos</a>
+      </nav>
+
+      <div class="brand-center">
+        <span class="brand-text">STUDIO GLOW</span>
+      </div>
+
+      <div class="nav-right">
+        <a class="nav-link" href="index.html#galeria">Galería</a>
+        <a class="btn-top" href="reserva.html">Reservar cita</a>
+      </div>
+    </div>
+    <div class="header-line"></div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Reservar cita</h1>
+
+        <ol class="steps">
+          <li class="steps__item">1. Servicio</li>
+          <li class="steps__item">2. Profesional</li>
+          <li class="steps__item">3. Fecha y hora</li>
+          <li class="steps__item">4. Confirmación</li>
+        </ol>
+
+        <form class="booking" action="#">
+          <div class="booking__col">
+            <label class="field">
+              <span class="field-label">Servicio</span>
+              <select class="field-input" required>
+                <option value="">Elige…</option>
+                <option>Corte</option>
+                <option>Color</option>
+                <option>Tratamiento</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span class="field-label">Profesional</span>
+              <select class="field-input">
+                <option value="">Cualquiera</option>
+                <option>Alex</option>
+                <option>Sam</option>
+                <option>Dani</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="booking__col">
+            <label class="field">
+              <span class="field-label">Fecha</span>
+              <input class="field-input" type="date" required>
+            </label>
+
+            <label class="field">
+              <span class="field-label">Hora</span>
+              <input class="field-input" type="time" required>
+            </label>
+          </div>
+
+          <div class="booking__actions">
+            <button class="btn-main" type="submit">Confirmar</button>
+            <a class="btn-top" style="margin-left:10px; box-shadow:none;" href="index.html">Volver</a>
+          </div>
+        </form>
+
+        <p class="fineprint fineprint-hidden">Oculto para demostrar visibility.</p>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
+
+
